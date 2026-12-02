@@ -1,11 +1,11 @@
 {
   "label": "新台",
-  "start": "2026-11-18",
+  "start": "2026-12-03",
   "items": [
-    {"name": "e盾の勇者の成り上がりEREF", "rate": "4P"},
-    {"name": "Lとある科学の超電磁砲2FV", "rate": "20S"},
-    {"name": "L スマスロ化物語 KH", "rate": "20S"},
-    {"name": "LダーリンインザフランキスSA", "rate": "20S"},
-    {"name": "Lダンベル何キロ持てる?X", "rate": "5S"}
+    {"name": "Lスマスロ北斗の拳 転生の章2MW", "rate": "20S"},
+    {"name": "L東京喰種CT", "rate": "20S"},
+    {"name": "S/沖ドキ!BLACK/GS", "rate": "20S"},
+    {"name": "P緋弾のアリア~緋緋神降臨~88Ver.FVA", "rate": "4P"},
+    {"name": "PAフィーバーパワフルR", "rate": "4P"}
   ]
 }
