@@ -1,11 +1,38 @@
 {
   "label": "新台",
-  "start": "2026-12-03",
+  "start": "2026-12-16",
   "items": [
-    {"name": "Lスマスロ北斗の拳 転生の章2MW", "rate": "20S"},
-    {"name": "L東京喰種CT", "rate": "20S"},
-    {"name": "S/沖ドキ!BLACK/GS", "rate": "20S"},
-    {"name": "P緋弾のアリア~緋緋神降臨~88Ver.FVA", "rate": "4P"},
-    {"name": "PAフィーバーパワフルR", "rate": "4P"}
+    {
+      "name": "eとある魔術の禁書目録 一方通行 最狂RRA",
+      "rate": "4P"
+    },
+    {
+      "name": "Pフィーバーありふれた職業で世界最強YR",
+      "rate": "4P"
+    },
+    {
+      "name": "Pとある魔術の禁書目録2 Light JWX",
+      "rate": "4P"
+    },
+    {
+      "name": "P江頭2:50 inナナシーV3",
+      "rate": "1P"
+    },
+    {
+      "name": "Lからくりサーカス2jG",
+      "rate": "5S"
+    },
+    {
+      "name": "Lからくりサーカス2jG",
+      "rate": "20S"
+    },
+    {
+      "name": "L革命機ヴァルヴレイヴ2jF",
+      "rate": "5S"
+    },
+    {
+      "name": "Lスロット ゾンビランドサガA1",
+      "rate": "20S"
+    }
   ]
 }
